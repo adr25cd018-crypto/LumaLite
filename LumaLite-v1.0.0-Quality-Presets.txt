@@ -1,0 +1,23 @@
+LumaLite v1.0.0 — QUALITY PRESET GUIDE
+Minecraft Java Edition 26.3 | Iris/OpenGL primary
+
+PRESET LADDER
+Potato  - Integrated-graphics / lowest-workload starting point. Shadows, PBR/POM, AO/SSGI, LPV, SSR/refraction, volumetric clouds, bloom and god rays are disabled.
+Normal  - Light everyday profile. Basic shadows and restrained SSAO; LPV and PBR are off.
+Medium  - Balanced profile. Terrain PBR, SSAO, modest clouds and adaptive LPV Performance.
+High    - Full PBR, filtered shadows, SSGI, adaptive LPV Balanced, SSR and god rays.
+Ultra   - Higher-cost shadows and sampling, LPV Quality, richer clouds and reflections.
+Absolute- Maximum-cost image-quality profile. 3072 shadow map, full-resolution GI/AO path, LPV Cinema, full-resolution 8-step clouds and 16-step SSR.
+
+SELECTING A PRESET
+1. Install the ZIP into the Minecraft shaderpacks folder. Do not extract it.
+2. Enable LumaLite in Iris.
+3. Open Shader Pack Settings and select the profile using the profile selector.
+4. Start with Potato or Normal on integrated graphics. Move upward one tier at a time and compare frame time in the same world and camera view.
+
+IMPORTANT LIMITATIONS
+- Potato is a workload-reduction preset, not a compatibility patch. It cannot create missing OpenGL/GLSL features or guarantee operation on every old integrated GPU.
+- LPV requires Iris COMPUTE_SHADERS and CUSTOM_IMAGES. The pack guards LPV behind these optional capabilities; if unavailable, LPV is disabled.
+- Profile names do not imply fixed FPS. No frame-rate, 1% low, GPU time or VRAM measurements were produced for this release.
+- After changing individual settings, the profile may become Custom. Re-select the preset to restore all preset values.
+- Absolute is intentionally demanding and may be unusable on mid-range hardware.
