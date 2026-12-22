@@ -1,12 +1,10 @@
-# 🌌 LumaLite v1.0.0
+# 🌌 # 🌌 LumaLite v1.0.6
 
 ### Minecraft Java Edition Shader Pack
 
 **Six Quality Modes. From Integrated Graphics to Cinematic Visuals.**
 
-LumaLite is a Minecraft Java Edition shader pack focused on visual quality, configurable graphics, lighting improvements and performance-conscious rendering.
-
-Whether you're using integrated graphics or a dedicated GPU, LumaLite aims to offer a suitable graphical experience through six different quality presets.
+Latest update: v1.0.6
 
 ---
 
