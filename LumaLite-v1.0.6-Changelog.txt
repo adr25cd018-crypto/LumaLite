@@ -1,0 +1,22 @@
+LumaLite v1.0.6 — Cinematic Lighting & Shadows Update
+
+Added
+- Volumetric Lighting 2.0: improved screen-space sun/moon shafts using an anisotropic phase approximation and depth-weighted atmospheric path response.
+- Advanced Moonlight System: weather-aware moon visibility, stronger directional response, wrapped diffuse approximation and cool ambient fill across terrain, entities, blocks and held items.
+- Contact Shadows: optional short-range screen-space occlusion in the final Overworld composite.
+- PCSS-style Soft Shadows: fixed 8-tap blocker search followed by variable-radius 9-tap PCF.
+- Shadow Stability: configurable shadow snap grid and deterministic non-jittered PCF/PCSS kernels.
+- Added settings for scattering strength, moonlight strengths, contact shadow quality and PCSS light size/radius.
+
+Preserved
+- All six quality profiles: Potato, Normal, Medium, High, Ultra and Absolute.
+- v1.0.5 temporal rendering, shader upsampling, LPV/GI and diagnostics implementation.
+- v1.0.4 RGBA16F/RGBA8 buffer metadata compile correction.
+- OpenGL + Iris is the primary target; no native Vulkan claim.
+
+Limitations
+- Volumetric lighting is a depth-aware screen-space scattering approximation, not a full 3D volumetric ray marcher.
+- Contact shadows are screen-space and can miss off-screen occluders or show screen-space artifacts.
+- PCSS is a PCSS-style approximation using the available shadow depth texture.
+- Shadow stability uses stable projection snapping and deterministic filters; it does not use a separate temporally reprojected shadow-history buffer.
+- GLSL compilation and in-game runtime tests have not yet been performed in this build environment.
